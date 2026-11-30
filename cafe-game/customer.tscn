@@ -5,6 +5,8 @@
 [node name="Customer" type="Node2D" unique_id=554009114]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1781155795]
+position = Vector2(905, 516)
+scale = Vector2(0.2475586, 0.2475586)
 texture = ExtResource("1_7tiyv")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1971589883]

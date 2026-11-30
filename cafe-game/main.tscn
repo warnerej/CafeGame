@@ -1,18 +1,18 @@
 [gd_scene format=3 uid="uid://byks0b3c4yw1q"]
 
-[ext_resource type="PackedScene" uid="uid://cswyebp8uisa8" path="res://background.tscn" id="1_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://dq28ouenfe22" path="res://table.tscn" id="1_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://qc7vcpw44grr" path="res://customer.tscn" id="2_lquwl"]
 [ext_resource type="PackedScene" uid="uid://xyqnc7iqsln7" path="res://cup.tscn" id="3_7mycd"]
 [ext_resource type="PackedScene" uid="uid://bms7n7fxmochs" path="res://coffee_machine.tscn" id="4_272bh"]
 
 [node name="Main" type="Node2D" unique_id=289776516]
 
-[node name="Background" parent="." unique_id=2124548341 instance=ExtResource("1_1bvp3")]
-position = Vector2(-2, -15)
+[node name="CoffeeMachine" parent="." unique_id=992417689 instance=ExtResource("4_272bh")]
 
 [node name="Customer" parent="." unique_id=554009114 instance=ExtResource("2_lquwl")]
-z_index = 1
+
+[node name="Table" parent="." unique_id=170016230 instance=ExtResource("1_1bvp3")]
 
 [node name="Cup" parent="." unique_id=463206596 instance=ExtResource("3_7mycd")]
-
-[node name="CoffeeMachine" parent="." unique_id=992417689 instance=ExtResource("4_272bh")]
+z_index = 10
+position = Vector2(928, 978)

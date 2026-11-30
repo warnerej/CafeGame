@@ -1,7 +1,12 @@
 [gd_scene format=3 uid="uid://bms7n7fxmochs"]
 
+[ext_resource type="Texture2D" uid="uid://baywqxgbckjlv" path="res://assets/elliot8.png" id="1_rq0kd"]
+
 [node name="CoffeeMachine" type="Node2D" unique_id=992417689]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=39951438]
+position = Vector2(241.00003, 458.00003)
+scale = Vector2(0.31713867, 0.31713867)
+texture = ExtResource("1_rq0kd")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1002980023]

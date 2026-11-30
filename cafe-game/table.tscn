@@ -1,5 +1,12 @@
 [gd_scene format=3 uid="uid://dq28ouenfe22"]
 
+[ext_resource type="Texture2D" uid="uid://ce0xh6pgnjs7m" path="res://assets/eliot4.png" id="1_jd0nb"]
+
 [node name="Table" type="Node2D" unique_id=170016230]
 
 [node name="Area2D" type="Area2D" parent="." unique_id=40767122]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1125336071]
+position = Vector2(964.0732, 432)
+scale = Vector2(0.8085366, 0.8085366)
+texture = ExtResource("1_jd0nb")
